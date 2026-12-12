@@ -1,81 +1,81 @@
 {
- "generated_at": "2026-12-11T22:42:04Z",
+ "generated_at": "2026-12-12T21:19:49Z",
  "min_n": 0,
  "audiences": {
   "student": {
-   "n": 1883,
+   "n": 1939,
    "questions": {
     "wyr_read": {
      "kind": "choice",
-     "n": 1883,
+     "n": 1939,
      "options": {
-      "Read things in hard copy": 61.8,
-      "Read things on a screen": 38.2
+      "Read things in hard copy": 62.0,
+      "Read things on a screen": 38.0
      }
     },
     "wyr_homework": {
      "kind": "choice",
-     "n": 1883,
+     "n": 1939,
      "options": {
-      "Do more homework on a computer": 62.7,
-      "Do more homework on paper": 37.3
+      "Do more homework on a computer": 62.9,
+      "Do more homework on paper": 37.1
      }
     },
     "use_phone_class": {
      "kind": "scale",
-     "n": 1883,
-     "mean": 2.9,
+     "n": 1939,
+     "mean": 2.91,
      "dist": [
-      21.6,
-      23.5,
+      21.4,
+      23.3,
       11.1,
-      10.1,
-      7.1,
+      10.5,
+      7.2,
       7.5,
       4.0,
       5.1,
       4.1,
-      3.0,
-      2.8
+      3.1,
+      2.7
      ]
     },
     "use_laptop_class": {
      "kind": "scale",
-     "n": 1883,
-     "mean": 4.08,
+     "n": 1939,
+     "mean": 4.07,
      "dist": [
-      11.8,
-      14.6,
-      11.1,
-      11.0,
-      9.3,
+      11.9,
+      14.5,
       11.2,
-      7.3,
-      5.8,
-      6.8,
+      11.1,
+      9.3,
+      11.0,
+      7.5,
+      5.9,
+      6.7,
       4.5,
-      6.6
+      6.4
      ]
     },
     "use_teacher_phone": {
      "kind": "choice",
-     "n": 1883,
+     "n": 1939,
      "options": {
-      "Never": 14.2,
+      "Never": 14.1,
       "Once per week": 21.8,
-      "A few times per week": 36.0,
+      "A few times per week": 36.2,
       "Most days of the week": 15.1,
-      "Every day": 12.9
+      "Every day": 12.8
      }
     }
    }
   },
   "elementary": {
-   "n": 1324,
+   "n": 1325,
    "questions": {
     "tech_access": {
      "kind": "multi",
-     "n": 1324,
+     "n": 1325,
      "options": {
       "1:1 devices": 82.0,
       "Cart or library checkout": 20.3,
@@ -86,13 +86,13 @@
     },
     "tech_screen_read": {
      "kind": "scale",
-     "n": 1324,
+     "n": 1325,
      "mean": 2.91,
      "dist": [
-      11.9,
+      11.8,
       24.5,
       17.4,
-      14.0,
+      14.1,
       4.9,
       12.8,
       4.2,
@@ -104,13 +104,13 @@
     },
     "tech_screen_hw": {
      "kind": "scale",
-     "n": 1324,
-     "mean": 0.85,
+     "n": 1325,
+     "mean": 0.86,
      "dist": [
-      75.0,
-      7.6,
+      74.9,
+      7.5,
       4.4,
-      3.5,
+      3.6,
       1.7,
       4.0,
       0.5,
@@ -122,7 +122,7 @@
     },
     "use_instr_personal": {
      "kind": "choice",
-     "n": 1324,
+     "n": 1325,
      "options": {
       "None": 12.5,
       "Up to 1 hour": 59.2,
@@ -135,12 +135,12 @@
     },
     "use_instr_other": {
      "kind": "choice",
-     "n": 1324,
+     "n": 1325,
      "options": {
       "None": 24.2,
-      "Up to 1 hour": 52.3,
+      "Up to 1 hour": 52.2,
       "1 to 2 hours": 15.0,
-      "2 to 3 hours": 6.1,
+      "2 to 3 hours": 6.2,
       "3 to 4 hours": 1.6,
       "4 to 5 hours": 0.4,
       "More than 5 hours": 0.4
@@ -148,9 +148,9 @@
     },
     "use_noninstr": {
      "kind": "choice",
-     "n": 1324,
+     "n": 1325,
      "options": {
-      "None": 61.3,
+      "None": 61.2,
       "Up to 1 hour": 32.9,
       "1 to 2 hours": 4.2,
       "2 to 3 hours": 1.2,
@@ -161,16 +161,16 @@
     },
     "view_screentime": {
      "kind": "choice",
-     "n": 1324,
+     "n": 1325,
      "options": {
       "Too low": 2.7,
       "About right": 61.4,
-      "Too high": 35.9
+      "Too high": 35.8
      }
     },
     "view_hardcopy": {
      "kind": "choice",
-     "n": 1324,
+     "n": 1325,
      "options": {
       "Yes": 50.8,
       "No": 49.2
@@ -178,49 +178,49 @@
     },
     "view_ban_hw": {
      "kind": "choice",
-     "n": 1324,
+     "n": 1325,
      "options": {
-      "Yes": 68.3,
-      "No": 31.7
+      "Yes": 68.2,
+      "No": 31.8
      }
     },
     "view_ban_device": {
      "kind": "choice",
-     "n": 1324,
+     "n": 1325,
      "options": {
-      "Yes": 53.2,
-      "No": 46.8
+      "Yes": 53.1,
+      "No": 46.9
      }
     }
    }
   },
   "educator": {
-   "n": 5797,
+   "n": 5899,
    "questions": {
     "use_between": {
      "kind": "scale",
-     "n": 2281,
+     "n": 2287,
      "mean": 3.83,
      "dist": [
-      17.7,
-      22.4,
-      8.6,
-      7.1,
+      17.8,
+      22.3,
+      8.7,
+      7.0,
       4.6,
-      8.2,
+      8.1,
       3.1,
       5.2,
       6.8,
-      9.9,
-      6.5
+      9.8,
+      6.6
      ]
     },
     "use_phone_class": {
      "kind": "scale",
-     "n": 2281,
-     "mean": 2.2,
+     "n": 2287,
+     "mean": 2.19,
      "dist": [
-      29.1,
+      29.2,
       27.2,
       11.5,
       8.8,
@@ -235,15 +235,15 @@
     },
     "use_laptop_class": {
      "kind": "scale",
-     "n": 2281,
-     "mean": 4.34,
+     "n": 2287,
+     "mean": 4.33,
      "dist": [
       8.8,
       12.8,
       10.2,
       12.7,
       7.5,
-      13.8,
+      13.7,
       6.8,
       9.1,
       9.3,
@@ -253,7 +253,7 @@
     },
     "policy_satisf": {
      "kind": "scale",
-     "n": 2281,
+     "n": 2287,
      "mean": 6.74,
      "dist": [
       10.9,
@@ -266,21 +266,21 @@
       7.5,
       12.0,
       15.3,
-      28.8
+      28.9
      ]
     },
     "view_screentime": {
      "kind": "choice",
-     "n": 2281,
+     "n": 2287,
      "options": {
       "Too low": 1.2,
-      "About right": 41.0,
+      "About right": 41.1,
       "Too high": 57.8
      }
     },
     "view_hardcopy": {
      "kind": "choice",
-     "n": 2281,
+     "n": 2287,
      "options": {
       "Yes": 55.7,
       "No": 44.3
@@ -288,7 +288,7 @@
     },
     "view_ban_hw": {
      "kind": "choice",
-     "n": 2281,
+     "n": 2287,
      "options": {
       "Yes": 44.3,
       "No": 55.7
@@ -296,7 +296,7 @@
     },
     "view_ban_device": {
      "kind": "choice",
-     "n": 2281,
+     "n": 2287,
      "options": {
       "Yes": 81.3,
       "No": 18.7
@@ -304,13 +304,13 @@
     },
     "view_ai": {
      "kind": "matrix",
-     "n": 2281,
+     "n": 2287,
      "rows": {
-      "Look up facts": 52.0,
+      "Look up facts": 51.9,
       "Get explanations of difficult concepts": 70.2,
       "Write the first draft of an essay": 5.0,
       "Revise an essay they drafted on their own": 36.1,
-      "Summarize books/texts instead of reading them": 5.7
+      "Summarize books/texts instead of reading them": 5.8
      }
     }
    }
