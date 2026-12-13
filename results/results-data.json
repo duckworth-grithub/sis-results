@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-12T21:19:49Z",
+ "generated_at": "2026-12-13T20:39:47Z",
  "min_n": 0,
  "audiences": {
   "student": {
-   "n": 1939,
+   "n": 1957,
    "questions": {
     "wyr_read": {
      "kind": "choice",
-     "n": 1939,
+     "n": 1957,
      "options": {
       "Read things in hard copy": 62.0,
       "Read things on a screen": 38.0
@@ -15,56 +15,56 @@
     },
     "wyr_homework": {
      "kind": "choice",
-     "n": 1939,
+     "n": 1957,
      "options": {
-      "Do more homework on a computer": 62.9,
-      "Do more homework on paper": 37.1
+      "Do more homework on a computer": 62.6,
+      "Do more homework on paper": 37.4
      }
     },
     "use_phone_class": {
      "kind": "scale",
-     "n": 1939,
+     "n": 1957,
      "mean": 2.91,
      "dist": [
-      21.4,
-      23.3,
+      21.3,
+      23.2,
       11.1,
       10.5,
       7.2,
-      7.5,
+      7.6,
       4.0,
       5.1,
-      4.1,
+      4.2,
       3.1,
       2.7
      ]
     },
     "use_laptop_class": {
      "kind": "scale",
-     "n": 1939,
-     "mean": 4.07,
+     "n": 1957,
+     "mean": 4.08,
      "dist": [
       11.9,
-      14.5,
-      11.2,
+      14.4,
       11.1,
-      9.3,
       11.0,
+      9.5,
+      10.9,
       7.5,
       5.9,
-      6.7,
-      4.5,
-      6.4
+      6.6,
+      4.6,
+      6.5
      ]
     },
     "use_teacher_phone": {
      "kind": "choice",
-     "n": 1939,
+     "n": 1957,
      "options": {
       "Never": 14.1,
-      "Once per week": 21.8,
-      "A few times per week": 36.2,
-      "Most days of the week": 15.1,
+      "Once per week": 21.9,
+      "A few times per week": 36.1,
+      "Most days of the week": 15.0,
       "Every day": 12.8
      }
     }
@@ -195,36 +195,36 @@
    }
   },
   "educator": {
-   "n": 5899,
+   "n": 5927,
    "questions": {
     "use_between": {
      "kind": "scale",
-     "n": 2287,
+     "n": 2290,
      "mean": 3.83,
      "dist": [
       17.8,
       22.3,
-      8.7,
+      8.6,
       7.0,
       4.6,
       8.1,
       3.1,
       5.2,
       6.8,
-      9.8,
+      9.9,
       6.6
      ]
     },
     "use_phone_class": {
      "kind": "scale",
-     "n": 2287,
+     "n": 2290,
      "mean": 2.19,
      "dist": [
-      29.2,
+      29.1,
       27.2,
-      11.5,
+      11.4,
       8.8,
-      4.7,
+      4.8,
       7.3,
       2.8,
       3.0,
@@ -235,15 +235,15 @@
     },
     "use_laptop_class": {
      "kind": "scale",
-     "n": 2287,
+     "n": 2290,
      "mean": 4.33,
      "dist": [
       8.8,
       12.8,
-      10.2,
+      10.3,
       12.7,
       7.5,
-      13.7,
+      13.8,
       6.8,
       9.1,
       9.3,
@@ -253,7 +253,7 @@
     },
     "policy_satisf": {
      "kind": "scale",
-     "n": 2287,
+     "n": 2290,
      "mean": 6.74,
      "dist": [
       10.9,
@@ -263,40 +263,40 @@
       2.4,
       10.1,
       3.2,
-      7.5,
+      7.6,
       12.0,
       15.3,
-      28.9
+      28.8
      ]
     },
     "view_screentime": {
      "kind": "choice",
-     "n": 2287,
+     "n": 2290,
      "options": {
       "Too low": 1.2,
-      "About right": 41.1,
+      "About right": 41.0,
       "Too high": 57.8
      }
     },
     "view_hardcopy": {
      "kind": "choice",
-     "n": 2287,
+     "n": 2290,
      "options": {
-      "Yes": 55.7,
-      "No": 44.3
+      "Yes": 55.8,
+      "No": 44.2
      }
     },
     "view_ban_hw": {
      "kind": "choice",
-     "n": 2287,
+     "n": 2290,
      "options": {
-      "Yes": 44.3,
-      "No": 55.7
+      "Yes": 44.2,
+      "No": 55.8
      }
     },
     "view_ban_device": {
      "kind": "choice",
-     "n": 2287,
+     "n": 2290,
      "options": {
       "Yes": 81.3,
       "No": 18.7
@@ -304,11 +304,11 @@
     },
     "view_ai": {
      "kind": "matrix",
-     "n": 2287,
+     "n": 2290,
      "rows": {
-      "Look up facts": 51.9,
-      "Get explanations of difficult concepts": 70.2,
-      "Write the first draft of an essay": 5.0,
+      "Look up facts": 52.0,
+      "Get explanations of difficult concepts": 70.1,
+      "Write the first draft of an essay": 5.1,
       "Revise an essay they drafted on their own": 36.1,
       "Summarize books/texts instead of reading them": 5.8
      }
