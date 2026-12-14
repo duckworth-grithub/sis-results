@@ -13,7 +13,10 @@ export/results_export.py    Qualtrics → results/results-data.json (whitelisted
 export/codebook-educator.csv  educator QIDs, answer codes and published labels (generated from the script)
 results-data-spec.md        data contract: fields pulled, JSON shape, page behaviour
 tools/check_results_url.py  checks a results link the way the page reads it
+tools/monitor.py            daily health check of the live site, data and saved test links
+tools/test-links.txt        one saved test link per report version, read by the monitor
 .github/workflows/results-refresh.yml   daily cron + manual run; commits the JSON
+.github/workflows/results-monitor.yml   daily cron + manual run; runs the monitor, opens an issue on failure
 ```
 
 All paths in the page are relative, so it works at any host or sub-path.
@@ -137,6 +140,24 @@ Test links locally (`python3 -m http.server`, then open http://localhost:8000 pl
 - `results/results-data.json` fails to load → baked-in sample numbers, footer says "Sample data".
 - No minimum sample size (`MIN_N` is 0): any question with at least one answer is published. A question nobody
   answered is `null` → "Not enough responses yet". Sample numbers are never mixed into live data.
+
+## Monitoring
+`.github/workflows/results-monitor.yml` runs `tools/monitor.py` daily at 13:00 UTC (GitHub may start it later) and on
+demand. It reads public files only and needs no secrets. It fails when:
+- the page, script, stylesheet or data file does not load, or `app.js` has a syntax error;
+- the live `app.js` or data file is not the one on `main` (a push or refresh that did not publish; a failed Pages
+  deploy leaves the site on the previous day's numbers until the deploy is re-run or the next refresh);
+- the data is more than 48 hours old, an audience has no responses, or a question has no answers;
+- the export met answer codes missing from its codebooks (`unmapped` in the data file; answer choices were edited
+  in Qualtrics);
+- a saved link in `tools/test-links.txt` is no longer read correctly (a parameter or answer code changed in `app.js`).
+
+On failure it opens one issue labeled `monitor` listing the failed checks (later failures comment on the same
+issue) and closes it when the checks pass again. GitHub emails the issue to people watching the repo and to the
+usernames in the repo variable `MONITOR_ASSIGNEES` (comma-separated). Run it by hand with `python3 tools/monitor.py`.
+
+Not covered: the link inside Qualtrics. If a survey edit breaks the end-of-survey link itself, only a test
+response shows it; check a link from a test run with `tools/check_results_url.py`.
 
 ## Export job notes
 - Requests `format: json` and reads each row's recode `values`, mapped through the codebooks at the top of the

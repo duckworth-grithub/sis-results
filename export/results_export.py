@@ -337,6 +337,8 @@ def main():
         lib = export(os.environ["SURVEY_LIBRARIAN"], LIB)
         audiences["librarian"] = aggregate(lib, LIB, "librarian")
         del lib
+    # tag -> count of answers whose code is in no codebook. Counts only. tools/monitor.py alerts when non-empty.
+    result["unmapped"] = dict(sorted(unmapped.items()))
     with open(OUT, "w") as fh:
         json.dump(result, fh, indent=1)
     print("wrote", OUT, {k: v["n"] for k, v in audiences.items()})  # counts only — never row data
