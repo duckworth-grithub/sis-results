@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-24T12:59:08Z",
+ "generated_at": "2026-12-25T12:52:07Z",
  "min_n": 0,
  "audiences": {
   "student": {
-   "n": 2626,
+   "n": 2627,
    "questions": {
     "wyr_read": {
      "kind": "choice",
-     "n": 2626,
+     "n": 2627,
      "options": {
       "Read things in hard copy": 58.2,
       "Read things on a screen": 41.8
@@ -15,7 +15,7 @@
     },
     "wyr_homework": {
      "kind": "choice",
-     "n": 2626,
+     "n": 2627,
      "options": {
       "Do more homework on a computer": 63.3,
       "Do more homework on paper": 36.7
@@ -23,11 +23,11 @@
     },
     "use_phone_class": {
      "kind": "scale",
-     "n": 2626,
+     "n": 2627,
      "mean": 3.09,
      "dist": [
       20.5,
-      21.7,
+      21.8,
       10.7,
       10.6,
       7.6,
@@ -41,12 +41,12 @@
     },
     "use_laptop_class": {
      "kind": "scale",
-     "n": 2626,
+     "n": 2627,
      "mean": 4.12,
      "dist": [
       13.1,
-      13.9,
-      10.1,
+      14.0,
+      10.0,
       11.2,
       9.0,
       11.1,
@@ -59,7 +59,7 @@
     },
     "use_teacher_phone": {
      "kind": "choice",
-     "n": 2626,
+     "n": 2627,
      "options": {
       "Never": 15.5,
       "Once per week": 21.7,
@@ -195,7 +195,7 @@
    }
   },
   "educator": {
-   "n": 7793,
+   "n": 7795,
    "questions": {
     "use_between": {
      "kind": "scale",
