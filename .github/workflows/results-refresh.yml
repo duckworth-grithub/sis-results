@@ -1,5 +1,7 @@
 # Secrets to add in repo Settings → Secrets and variables → Actions:
-#   QUALTRICS_TOKEN, QUALTRICS_DATACENTER (yul1), SURVEY_TEEN (SV_6LFWjsZ51O8XInY), SURVEY_EDUCATOR (SV_bxUuSACfns11z5s),
+#   QUALTRICS_CLIENT_ID, QUALTRICS_CLIENT_SECRET (OAuth client, grant type "Client Credentials", scope
+#   read:survey_responses; QUALTRICS_TOKEN is the legacy API token, used only when no client is set),
+#   QUALTRICS_DATACENTER (yul1), SURVEY_TEEN (SV_6LFWjsZ51O8XInY), SURVEY_EDUCATOR (SV_bxUuSACfns11z5s),
 #   SURVEY_LIBRARIAN (SV_9BO9iR0YKZ2lVie; librarian satisfaction, AI and Your View)
 name: Refresh results data
 on:
@@ -21,6 +23,8 @@ jobs:
       - run: pip install requests
       - name: Aggregate
         env:
+          QUALTRICS_CLIENT_ID: ${{ secrets.QUALTRICS_CLIENT_ID }}
+          QUALTRICS_CLIENT_SECRET: ${{ secrets.QUALTRICS_CLIENT_SECRET }}
           QUALTRICS_TOKEN: ${{ secrets.QUALTRICS_TOKEN }}
           QUALTRICS_DATACENTER: ${{ secrets.QUALTRICS_DATACENTER }}
           SURVEY_TEEN: ${{ secrets.SURVEY_TEEN }}

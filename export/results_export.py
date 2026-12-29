@@ -4,7 +4,10 @@ Pulls ONLY the whitelisted questions from Qualtrics, aggregates per audience,
 writes results-data.json. Raw responses live in memory only.
 
 Env vars (set as scheduler secrets):
-  QUALTRICS_TOKEN        API token (read-only user recommended)
+  QUALTRICS_CLIENT_ID    OAuth client (Account Settings → Qualtrics IDs → OAuth Client Manager, grant type
+  QUALTRICS_CLIENT_SECRET  "Client Credentials", scope read:survey_responses). Used when both are set.
+  QUALTRICS_OAUTH_SCOPE  optional; default read:survey_responses
+  QUALTRICS_TOKEN        legacy API token; used only when no OAuth client is set
   QUALTRICS_DATACENTER   "yul1" (from Account Settings → Qualtrics IDs)
   SURVEY_TEEN            SV_6LFWjsZ51O8XInY  (from SIS_Student_2026-2027.qsf)
   SURVEY_EDUCATOR        SV_bxUuSACfns11z5s
@@ -16,7 +19,10 @@ import io, json, os, sys, time, zipfile
 from datetime import datetime, timezone
 import requests
 
-TOKEN = os.environ["QUALTRICS_TOKEN"]
+TOKEN = os.environ.get("QUALTRICS_TOKEN", "").strip()
+CLIENT_ID = os.environ.get("QUALTRICS_CLIENT_ID", "").strip()
+CLIENT_SECRET = os.environ.get("QUALTRICS_CLIENT_SECRET", "").strip()
+OAUTH_SCOPE = os.environ.get("QUALTRICS_OAUTH_SCOPE", "").strip() or "read:survey_responses"
 DC = os.environ["QUALTRICS_DATACENTER"]
 MIN_N = int(os.environ.get("MIN_N", "0"))
 
@@ -28,7 +34,30 @@ OUT = os.environ.get("OUT", "results-data.json")
 # When the 3-point screen-time question went live (ISO time, e.g. "2026-09-25T14:00:00Z"). Optional; see SCREEN_5PT.
 SCREEN_5PT_UNTIL = os.environ.get("SCREEN_5PT_UNTIL", "").strip() or None
 BASE = f"https://{DC}.qualtrics.com/API/v3"
-H = {"X-API-TOKEN": TOKEN, "Content-Type": "application/json"}
+
+
+def auth_headers():
+    """Headers for the Qualtrics API. With an OAuth client set, a one-hour access token is requested with the
+    client credentials and sent as a Bearer token; otherwise the legacy API token is sent. Nothing secret is printed."""
+    if CLIENT_ID and CLIENT_SECRET:
+        r = requests.post(f"https://{DC}.qualtrics.com/oauth2/token", auth=(CLIENT_ID, CLIENT_SECRET),
+                          data={"grant_type": "client_credentials", "scope": OAUTH_SCOPE}, timeout=60)
+        try:
+            j = r.json()
+        except ValueError:
+            j = {}
+        if not r.ok or not j.get("access_token"):
+            why = " ".join(str(j.get(k)) for k in ("error", "error_description") if j.get(k)) or "(no message)"
+            sys.exit(f"Qualtrics refused the OAuth client ({r.status_code}) for scope {OAUTH_SCOPE}: {why}")
+        print(f"Qualtrics sign-in: OAuth client, scope {j.get('scope') or OAUTH_SCOPE}")
+        return {"Authorization": "Bearer " + j["access_token"], "Content-Type": "application/json"}
+    if TOKEN:
+        print("Qualtrics sign-in: legacy API token (no OAuth client set)")
+        return {"X-API-TOKEN": TOKEN, "Content-Type": "application/json"}
+    sys.exit("No Qualtrics credential: set QUALTRICS_CLIENT_ID and QUALTRICS_CLIENT_SECRET (or QUALTRICS_TOKEN)")
+
+
+H = auth_headers()
 
 # --- Codebooks: Qualtrics recode value -> label published in results-data.json -----
 # Recodes come from the 2026-27 .qsf files. Keying on recodes (not choice text) is

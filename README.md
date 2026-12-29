@@ -30,7 +30,9 @@ working.
 2. Settings → Pages → Deploy from branch → `main` / root.
 3. Custom domain `results.screensinschools.org`: set in Settings → Pages (with "Enforce HTTPS"), DNS `CNAME`
    record `results` → `duckworth-grithub.github.io`. Keep the repo's `CNAME` file; it holds the domain.
-4. Settings → Secrets → Actions: `QUALTRICS_TOKEN`, `QUALTRICS_DATACENTER`, `SURVEY_TEEN`, `SURVEY_EDUCATOR`, `SURVEY_LIBRARIAN` (SV_9BO9iR0YKZ2lVie).
+4. Settings → Secrets → Actions: `QUALTRICS_CLIENT_ID` and `QUALTRICS_CLIENT_SECRET` (an OAuth client from Account Settings →
+   Qualtrics IDs → OAuth Client Manager, grant type "Client Credentials", scope `read:survey_responses`; the legacy
+   `QUALTRICS_TOKEN` is used only when no client is set), `QUALTRICS_DATACENTER`, `SURVEY_TEEN`, `SURVEY_EDUCATOR`, `SURVEY_LIBRARIAN` (SV_9BO9iR0YKZ2lVie).
    Optional variable (Variables tab): `SCREEN_5PT_UNTIL` — see "Screen time" below.
 5. Actions → "Refresh results data" → Run workflow once to replace the sample JSON.
 
