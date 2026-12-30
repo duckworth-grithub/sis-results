@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T18:50:15Z",
+ "generated_at": "2026-12-30T13:26:58Z",
  "min_n": 0,
  "audiences": {
   "student": {
@@ -71,14 +71,14 @@
    }
   },
   "elementary": {
-   "n": 1421,
+   "n": 1422,
    "questions": {
     "tech_access": {
      "kind": "multi",
-     "n": 1421,
+     "n": 1422,
      "options": {
-      "1:1 devices": 81.5,
-      "Cart or library checkout": 21.0,
+      "1:1 devices": 81.4,
+      "Cart or library checkout": 21.1,
       "Computer lab": 6.3,
       "Bring your own device": 0.4,
       "No device access": 2.8
@@ -86,25 +86,25 @@
     },
     "tech_screen_read": {
      "kind": "scale",
-     "n": 1421,
+     "n": 1422,
      "mean": 2.91,
      "dist": [
       11.6,
       24.5,
       17.6,
-      14.4,
+      14.3,
       4.9,
       12.9,
-      4.2,
+      4.1,
       4.0,
-      3.7,
+      3.8,
       1.8,
       0.5
      ]
     },
     "tech_screen_hw": {
      "kind": "scale",
-     "n": 1421,
+     "n": 1422,
      "mean": 0.87,
      "dist": [
       74.8,
@@ -122,7 +122,7 @@
     },
     "use_instr_personal": {
      "kind": "choice",
-     "n": 1421,
+     "n": 1422,
      "options": {
       "None": 12.7,
       "Up to 1 hour": 59.0,
@@ -135,9 +135,9 @@
     },
     "use_instr_other": {
      "kind": "choice",
-     "n": 1421,
+     "n": 1422,
      "options": {
-      "None": 24.6,
+      "None": 24.5,
       "Up to 1 hour": 51.7,
       "1 to 2 hours": 15.2,
       "2 to 3 hours": 6.2,
@@ -148,11 +148,11 @@
     },
     "use_noninstr": {
      "kind": "choice",
-     "n": 1421,
+     "n": 1422,
      "options": {
       "None": 61.1,
       "Up to 1 hour": 33.0,
-      "1 to 2 hours": 4.2,
+      "1 to 2 hours": 4.1,
       "2 to 3 hours": 1.3,
       "3 to 4 hours": 0.3,
       "4 to 5 hours": 0.1,
@@ -161,16 +161,16 @@
     },
     "view_screentime": {
      "kind": "choice",
-     "n": 1421,
+     "n": 1422,
      "options": {
       "Too low": 2.6,
-      "About right": 62.1,
-      "Too high": 35.3
+      "About right": 62.0,
+      "Too high": 35.4
      }
     },
     "view_hardcopy": {
      "kind": "choice",
-     "n": 1421,
+     "n": 1422,
      "options": {
       "Yes": 51.1,
       "No": 48.9
@@ -178,7 +178,7 @@
     },
     "view_ban_hw": {
      "kind": "choice",
-     "n": 1421,
+     "n": 1422,
      "options": {
       "Yes": 68.5,
       "No": 31.5
@@ -186,7 +186,7 @@
     },
     "view_ban_device": {
      "kind": "choice",
-     "n": 1421,
+     "n": 1422,
      "options": {
       "Yes": 53.6,
       "No": 46.4
@@ -195,11 +195,11 @@
    }
   },
   "educator": {
-   "n": 7830,
+   "n": 7835,
    "questions": {
     "use_between": {
      "kind": "scale",
-     "n": 3126,
+     "n": 3129,
      "mean": 4.14,
      "dist": [
       16.5,
@@ -217,11 +217,11 @@
     },
     "use_phone_class": {
      "kind": "scale",
-     "n": 3126,
+     "n": 3129,
      "mean": 2.3,
      "dist": [
       27.7,
-      26.9,
+      26.8,
       11.4,
       8.9,
       5.3,
@@ -235,7 +235,7 @@
     },
     "use_laptop_class": {
      "kind": "scale",
-     "n": 3126,
+     "n": 3129,
      "mean": 4.28,
      "dist": [
       8.8,
@@ -246,17 +246,17 @@
       13.3,
       6.6,
       8.7,
-      9.0,
+      8.9,
       5.6,
       3.6
      ]
     },
     "policy_satisf": {
      "kind": "scale",
-     "n": 3126,
+     "n": 3129,
      "mean": 6.51,
      "dist": [
-      12.7,
+      12.8,
       3.4,
       3.4,
       3.7,
@@ -271,7 +271,7 @@
     },
     "view_screentime": {
      "kind": "choice",
-     "n": 3126,
+     "n": 3129,
      "options": {
       "Too low": 1.2,
       "About right": 41.3,
@@ -280,15 +280,15 @@
     },
     "view_hardcopy": {
      "kind": "choice",
-     "n": 3126,
+     "n": 3129,
      "options": {
-      "Yes": 56.2,
-      "No": 43.8
+      "Yes": 56.3,
+      "No": 43.7
      }
     },
     "view_ban_hw": {
      "kind": "choice",
-     "n": 3126,
+     "n": 3129,
      "options": {
       "Yes": 42.6,
       "No": 57.4
@@ -296,15 +296,15 @@
     },
     "view_ban_device": {
      "kind": "choice",
-     "n": 3126,
+     "n": 3129,
      "options": {
-      "Yes": 81.3,
-      "No": 18.7
+      "Yes": 81.4,
+      "No": 18.6
      }
     },
     "view_ai": {
      "kind": "matrix",
-     "n": 3126,
+     "n": 3129,
      "rows": {
       "Look up facts": 53.5,
       "Get explanations of difficult concepts": 70.7,
