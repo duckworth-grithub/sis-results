@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T13:42:13Z",
+ "generated_at": "2027-01-01T14:13:48Z",
  "min_n": 0,
  "audiences": {
   "student": {
@@ -195,12 +195,12 @@
    }
   },
   "educator": {
-   "n": 7842,
+   "n": 7843,
    "questions": {
     "use_between": {
      "kind": "scale",
-     "n": 3132,
-     "mean": 4.13,
+     "n": 3133,
+     "mean": 4.14,
      "dist": [
       16.5,
       20.8,
@@ -209,7 +209,7 @@
       4.3,
       7.7,
       3.2,
-      5.4,
+      5.5,
       7.1,
       12.2,
       7.6
@@ -217,25 +217,25 @@
     },
     "use_phone_class": {
      "kind": "scale",
-     "n": 3132,
+     "n": 3133,
      "mean": 2.3,
      "dist": [
       27.7,
-      26.9,
+      26.8,
       11.4,
       8.9,
       5.3,
       7.2,
       3.2,
       3.4,
-      2.7,
+      2.6,
       1.9,
       1.5
      ]
     },
     "use_laptop_class": {
      "kind": "scale",
-     "n": 3132,
+     "n": 3133,
      "mean": 4.28,
      "dist": [
       8.8,
@@ -245,18 +245,18 @@
       7.8,
       13.3,
       6.6,
-      8.7,
-      8.9,
+      8.6,
+      9.0,
       5.6,
       3.6
      ]
     },
     "policy_satisf": {
      "kind": "scale",
-     "n": 3132,
+     "n": 3133,
      "mean": 6.51,
      "dist": [
-      12.7,
+      12.8,
       3.4,
       3.4,
       3.7,
@@ -266,12 +266,12 @@
       7.9,
       11.4,
       15.1,
-      26.9
+      26.8
      ]
     },
     "view_screentime": {
      "kind": "choice",
-     "n": 3132,
+     "n": 3133,
      "options": {
       "Too low": 1.2,
       "About right": 41.3,
@@ -280,7 +280,7 @@
     },
     "view_hardcopy": {
      "kind": "choice",
-     "n": 3132,
+     "n": 3133,
      "options": {
       "Yes": 56.2,
       "No": 43.8
@@ -288,7 +288,7 @@
     },
     "view_ban_hw": {
      "kind": "choice",
-     "n": 3132,
+     "n": 3133,
      "options": {
       "Yes": 42.6,
       "No": 57.4
@@ -296,7 +296,7 @@
     },
     "view_ban_device": {
      "kind": "choice",
-     "n": 3132,
+     "n": 3133,
      "options": {
       "Yes": 81.4,
       "No": 18.6
@@ -304,9 +304,9 @@
     },
     "view_ai": {
      "kind": "matrix",
-     "n": 3132,
+     "n": 3133,
      "rows": {
-      "Look up facts": 53.5,
+      "Look up facts": 53.6,
       "Get explanations of difficult concepts": 70.7,
       "Write the first draft of an essay": 5.4,
       "Revise an essay they drafted on their own": 36.5,
